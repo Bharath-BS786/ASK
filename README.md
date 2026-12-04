@@ -2,11 +2,6 @@
 # Aim
 Write a simple Python program for the modulation and demodulation of ASK and FSK.
 # Tools required
-# Program
-```# ASK
-# Aim
-Write a simple Python program for the modulation and demodulation of ASK and FSK.
-# Tools required
 Google Colab
 
 Personal laptop
@@ -80,15 +75,3 @@ plt.tight_layout(); plt.show()
 
 # Results
 Thus, the ASK and FSK performed using colab
-
-Attach the program
-```
-# Output Waveform
-```
-Attach the output waveform
-```
-# Results
-```
-Attach the output waveform
-```
-# Hardware experiment output waveform.
